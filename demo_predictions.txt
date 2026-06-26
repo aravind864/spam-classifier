@@ -1,0 +1,4 @@
+[SPAM] Congratulations! You've won a $1000 Walmart gift card. Click here to claim now!
+[HAM] Hey, are we still meeting for lunch tomorrow?
+[SPAM] URGENT: Your account has been suspended. Verify your details immediately.
+[HAM] Can you send me the report before end of day?

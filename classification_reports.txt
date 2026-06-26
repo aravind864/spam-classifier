@@ -1,0 +1,28 @@
+=== Naive Bayes ===
+Accuracy: 0.9677
+F1 (spam): 0.8626
+
+              precision    recall  f1-score   support
+
+         ham     0.9641    1.0000    0.9817       966
+        spam     1.0000    0.7584    0.8626       149
+
+    accuracy                         0.9677      1115
+   macro avg     0.9820    0.8792    0.9222      1115
+weighted avg     0.9689    0.9677    0.9658      1115
+
+
+=== Linear SVM ===
+Accuracy: 0.9812
+F1 (spam): 0.9273
+
+              precision    recall  f1-score   support
+
+         ham     0.9846    0.9938    0.9892       966
+        spam     0.9571    0.8993    0.9273       149
+
+    accuracy                         0.9812      1115
+   macro avg     0.9709    0.9466    0.9583      1115
+weighted avg     0.9809    0.9812    0.9809      1115
+
+
